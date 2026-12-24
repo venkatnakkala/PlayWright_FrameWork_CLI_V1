@@ -21,6 +21,7 @@
     "mysql2": "^3.27.0",
     "xlsx": "^0.18.5"
   },
+  /* new changes are added to file*/
 "scripts": { 
 "test:api": "playwright test --grep @api", 
 "test:web": "playwright test --grep @web",
